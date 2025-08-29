@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>making movements</title>
+  <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved) document.documentElement.setAttribute('data-theme', saved);
+        else document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">🌓</button>
+
+  <header>
+    <h1>m a k i n g &#124; m o v e m e n t s</h1>
+    <h3>counterculture creative collective</h3>
+  </header>
+
+  <main>
+    <section>
+      <img src="images/30.png" alt="there’s an elephant in the room">
+      <figcaption><small><em>there’s an elephant in the room — banksy</em></small></figcaption>
+    </section>
+
+    <section>
+      <p>our political systems are failing us<br>
+      noone believes our leaders will solve our problems</p>
+      <p>and the far right winning</p>
+      <p>the old model is broken<br>
+      nothing will change</p>
+      <p><strong>until we fix it</strong></p>
+    </section>
+
+    <section>
+      <p>we are an emerging collective of artists exploring the question of our time:</p>
+      <blockquote>what would real democracy look like?</blockquote>
+    </section>
+
+    <section class="pairs">
+      <p><span class="strike">representation</span> ≠ participation</p>
+      <p><span class="strike">aid</span> ≠ agency</p>
+      <p><span class="strike">politics</span> ≠ people</p>
+      <p><span class="strike">leadership</span> ≠ collective</p>
+      <p><span class="strike">polarisation</span> ≠ community</p>
+      <p><span class="strike">despair</span> ≠ hope</p>
+    </section>
+
+    <section>
+      <img src="images/32.png" alt="through art we can imagine different ways of being">
+      <figcaption><small><em>through art we can imagine different ways of being — dr debbie yeboah</em></small></figcaption>
+    </section>
+
+    <section>
+      <p>we<br>
+      believe in the power of creativity<br>
+      to shift culture</p>
+      <p>we make art, events and experiences<br>
+      we imagine how things could be different</p>
+      <p>to<br><strong>create a vision of a future<br>
+      that people can believe in</strong></p>
+    </section>
+
+    <section>
+      <img src="images/31.png" alt="use us artists">
+      <figcaption><small><em>use us artists, so that we can feel facts more strongly — cornelius obonya</em></small></figcaption>
+    </section>
+
+    <section>
+      <h3>coming up:</h3>
+      <p><em>postcards + paste-ups series</em><br>
+      <em>meet-ups + studio sessions</em><br>
+      <em>making movements podcast</em><br>
+      <em>assembly culture project</em><br>
+      <em>commissions, installations + activations</em></p>
+    </section>
+
+    <section>
+      <h3>join us</h3>
+      <p>say hi and find out what we’re up to next</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="mailto:hello@example.com">get in touch</a></p>
+    <p><small>this is a <a href="https://solar.lowtechmagazine.com/about/the-solar-website/" target="_blank" rel="noopener">low tech</a> website for minimal energy use</small></p>
+  </footer>
+
+  <script>
+    (function() {
+      var btn = document.getElementById('theme-toggle');
+      btn.addEventListener('click', function() {
+        var root = document.documentElement;
+        var current = root.getAttribute('data-theme') || 'dark';
+        var next = current === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch(e) {}
+      });
+    })();
+  </script>
+
+</body>
+</html>
